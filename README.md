@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Sunil
 
-Full-stack developer passionate about building secure, scalable, and user-friendly web apps. I work primarily with Node.js, Express.js, Nest.js and React.js, and love solving real-world problems with clean, maintainable code.
+Full Stack Developer with 4+ years of experience building REST APIs, microservices, and web applications using Node.js, NestJS, React.js, Next.js, and PostgreSQL. Experience in banking and financial services platforms, secure authentication (JWT, OAuth 2.0, Role-Based Access Control), AWS, Google Cloud Platform (GCP), Docker, and Large Language Model (LLM) integration.
 
 ---
 
