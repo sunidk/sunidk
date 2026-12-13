@@ -6,8 +6,8 @@ Full Stack Developer with 4+ years of experience building REST APIs, microservic
 
 ## 🛠 Technical Skills
 
-- **Languages::** JavaScript (ES6+), TypeScript, HTML5, CSS3, SQL
-- **Backend:::** Node.js, Express.js, NestJS, REST API, Microservices Architecture, WebSocket, Swagger
+- **Languages:** JavaScript (ES6+), TypeScript, HTML5, CSS3, SQL
+- **Backend:** Node.js, Express.js, NestJS, REST API, Microservices Architecture, WebSocket, Swagger
 - **Frontend:** React.js, Next.js, React Hooks, Bootstrap
 - **Databases and ORMs:** PostgreSQL, MongoDB, Redis, Firebase, Prisma ORM, Sequelize, Query Optimization, Indexing 
 - **Cloud & DevOps:** Amazon Web Services (AWS), AWS S3, Google Cloud Platform (GCP), Docker, Jenkins, CI/CD 
